@@ -1,0 +1,37 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="RXRlnJIrIGqtnPUpF7Il">
+    <mxGraphModel dx="603" dy="507" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;Main&amp;gt;" vertex="1">
+          <mxGeometry height="40" width="440" x="160" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;Footer&amp;gt;&lt;div&gt;2026 | social Media | Contact Info&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="440" x="160" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;aside&amp;gt;&lt;div&gt;links&lt;/div&gt;&lt;div&gt;profile&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="90" x="510" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;Section&amp;gt;&lt;div&gt;Featured projects / Highlights&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="440" x="160" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;section&amp;gt;&lt;div&gt;Skills / Experience&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="340" x="160" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;Section&amp;gt;&lt;div&gt;welcome / Intro (hero Section)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="440" x="160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;nav&amp;gt;&lt;div&gt;Home | About | Projects | Gallery | Contact&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="440" x="160" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt; Name / Logo / Site Title" vertex="1">
+          <mxGeometry height="40" width="440" x="160" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="MWzhSnTGs7f_EZ1gYD_l-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;Home Page&amp;gt;" vertex="1">
+          <mxGeometry height="40" width="440" x="160" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
